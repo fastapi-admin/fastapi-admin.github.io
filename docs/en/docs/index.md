@@ -1,7 +1,7 @@
 # FastAPI Admin
 
 [![image](https://img.shields.io/pypi/v/fastapi-admin.svg?style=flat)](https://pypi.python.org/pypi/fastapi-admin)
-[![image](https://img.shields.io/github/license/fastapi-admin/fastapi-admin)](https://github.com/fastapi-admin/fastapi-admin)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/fastapi-admin/fastapi-admin/blob/dev/LICENSE)
 [![image](https://github.com/fastapi-admin/fastapi-admin/workflows/deploy/badge.svg)](https://github.com/fastapi-admin/fastapi-admin/actions?query=workflow:deploy)
 [![image](https://github.com/fastapi-admin/fastapi-admin/workflows/pypi/badge.svg)](https://github.com/fastapi-admin/fastapi-admin/actions?query=workflow:pypi)
 
@@ -59,5 +59,5 @@ See documentation at <https://fastapi-admin-docs.long2ice.io>.
 ## License
 
 This project is licensed under the
-[Apache-2.0](https://github.com/fastapi-admin/fastapi-admin/blob/master/LICENSE)
+[MITNC-1.0](https://github.com/fastapi-admin/fastapi-admin/blob/dev/LICENSE)
 License.

@@ -3,6 +3,7 @@ name = "fastapi-admin.github.io"
 version = "0.1.0"
 description = "Docs of fastapi-admin"
 authors = ["long2ice <long2ice@gmail.com>"]
+license = "LicenseRef-MITNC-1.0"
 
 [tool.poetry.dependencies]
 python = "^3.8"
